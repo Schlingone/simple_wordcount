@@ -1,0 +1,15 @@
+#VSCode
+.vscode
+
+# binaries
+simplewc
+
+# object files
+*.o
+
+# editor files
+*.swp
+.DS_Store
+
+# precompiled headers
+*.gch
